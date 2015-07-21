@@ -20,8 +20,11 @@ You have to run both projects _simultaneously_ in order for the project to work.
 * **ng** folder for angular scripts in which are composed of
 
 _controllers_ - client-side logic for the javascript
+
 _route_ - where our routing is rendered
+
 _services_ - where we do our http calls from javascript
+
 _views_ - all html files are here
 
 * You'll also notice that we only have one cshtml file for rendering and one for main yet, the app runs with a lot of functions. Magic isn't it?
